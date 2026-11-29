@@ -1,0 +1,8 @@
+﻿cenario,paises,ari,silhueta,paises_com_grupo_diferente
+Inflação limitada no percentil 95,167,0.98102462,0.38276142,1
+Inflação sem limitação,167,0.96235539,0.41009675,2
+Imputação por cinco vizinhos,167,0.98166941,0.39545964,1
+Sem transformação de assimetria,167,0.36948908,0.44650888,64
+Sem escalonamento final,167,0.71472536,0.60314156,17
+Inflação da Turquia tratada como ausente,167,1,0.38435465,0
+Somente países com quatro valores válidos,161,1,0.39693955,0

@@ -1,0 +1,5 @@
+﻿,child_mort,income,acesso_esgoto_pct,inflation
+child_mort,1,-0.8650162,-0.94970346,0.48653996
+income,-0.8650162,1,0.92156423,-0.31248931
+acesso_esgoto_pct,-0.94970346,0.92156423,1,-0.44458214
+inflation,0.48653996,-0.31248931,-0.44458214,1

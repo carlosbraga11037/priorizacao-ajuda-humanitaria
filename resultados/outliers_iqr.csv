@@ -1,0 +1,18 @@
+﻿country,indicador,valor,limite_iqr_inferior,limite_iqr_superior
+Central African Republic,child_mort,149,-73.25,143.15
+Chad,child_mort,150,-73.25,143.15
+Haiti,child_mort,208,-73.25,143.15
+Sierra Leone,child_mort,165,-73.25,143.15
+Brunei,income,80600,-25631.25,51938.75
+Kuwait,income,75200,-25631.25,51938.75
+Luxembourg,income,91700,-25631.25,51938.75
+Norway,income,62300,-25631.25,51938.75
+Qatar,income,125000,-25631.25,51938.75
+Singapore,income,72100,-25631.25,51938.75
+Switzerland,income,55500,-25631.25,51938.75
+United Arab Emirates,income,57600,-25631.25,51938.75
+Mongolia,inflation,39.2,-12.1,24.94
+Nigeria,inflation,104,-12.1,24.94
+Timor-Leste,inflation,26.5,-12.1,24.94
+Turkey,inflation,100000,-12.1,24.94
+Venezuela,inflation,96,-12.1,24.94

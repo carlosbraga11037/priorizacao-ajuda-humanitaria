@@ -1,0 +1,196 @@
+{
+  "arquivo": "paises_help_international.csv",
+  "sha256_entrada": "040fda38bac5a8dee0be173375227e67ee0fd9cc62db2a4e3a4b817da7a2dc66",
+  "paises": 167,
+  "indicadores_disponiveis": 17,
+  "faltantes_originais_base": 15,
+  "duplicatas": 0,
+  "indicadores_modelo": [
+    "child_mort",
+    "income",
+    "acesso_esgoto_pct",
+    "inflation"
+  ],
+  "valores_imputados": 6,
+  "paises_com_imputacao": 6,
+  "k_escolhido": 3,
+  "k_maior_silhueta": 2,
+  "criterio_k": "Três perfis acionáveis; k=2 apresenta maior silhueta, mas separa apenas dois blocos amplos.",
+  "parametros": {
+    "limite_inflacao": 98.79999999999995,
+    "medianas_imputacao": {
+      "child_mort": 19.3,
+      "income": 10180.0,
+      "acesso_esgoto_pct": 58.6,
+      "inflation": 5.265
+    },
+    "lambda_inflacao": 0.36398975435868947,
+    "media_escala": {
+      "child_mort": 3.1246834169636846,
+      "income": 9.12418226173351,
+      "acesso_esgoto_pct": 57.35089820359283,
+      "inflation": 2.6924213655460605
+    },
+    "desvio_escala": {
+      "child_mort": 1.078609224038426,
+      "income": 1.2208020404516082,
+      "acesso_esgoto_pct": 24.489146730265304,
+      "inflation": 2.4218356042893676
+    }
+  },
+  "silhueta_kmeans": 0.38955246239434776,
+  "silhueta_ward": 0.37058963225520947,
+  "ari_ward": 0.7877523261116466,
+  "concordancias_ward": 155,
+  "prioritarios_em_ambos": 46,
+  "tamanhos_ward": {
+    "Necessidades mais graves": 47,
+    "Necessidades intermediárias": 67,
+    "Melhores condições relativas": 53
+  },
+  "prioritarios_kmeans": [
+    "Afghanistan",
+    "Angola",
+    "Benin",
+    "Burkina Faso",
+    "Burundi",
+    "Cambodia",
+    "Cameroon",
+    "Central African Republic",
+    "Chad",
+    "Comoros",
+    "Congo, Dem. Rep.",
+    "Congo, Rep.",
+    "Cote d'Ivoire",
+    "Eritrea",
+    "Gambia",
+    "Ghana",
+    "Guinea",
+    "Guinea-Bissau",
+    "Haiti",
+    "India",
+    "Kenya",
+    "Kiribati",
+    "Kyrgyz Republic",
+    "Lao",
+    "Lesotho",
+    "Liberia",
+    "Madagascar",
+    "Malawi",
+    "Mali",
+    "Mauritania",
+    "Micronesia, Fed. Sts.",
+    "Mozambique",
+    "Myanmar",
+    "Nepal",
+    "Niger",
+    "Nigeria",
+    "Pakistan",
+    "Rwanda",
+    "Senegal",
+    "Sierra Leone",
+    "Solomon Islands",
+    "Sudan",
+    "Tajikistan",
+    "Tanzania",
+    "Timor-Leste",
+    "Togo",
+    "Uganda",
+    "Yemen",
+    "Zambia"
+  ],
+  "prioritarios_apenas_kmeans": [
+    "India",
+    "Nepal",
+    "Nigeria"
+  ],
+  "prioritarios_apenas_ward": [
+    "Vanuatu"
+  ],
+  "silhuetas_negativas": 1,
+  "valores_inflacao_limitados": [
+    "Nigeria",
+    "Turkey"
+  ],
+  "sensibilidade": [
+    {
+      "cenario": "Inflação limitada no percentil 95",
+      "paises": 167,
+      "ari": 0.9810246175544926,
+      "silhueta": 0.38276142280620834,
+      "paises_com_grupo_diferente": 1
+    },
+    {
+      "cenario": "Inflação sem limitação",
+      "paises": 167,
+      "ari": 0.9623553930573309,
+      "silhueta": 0.41009674826335657,
+      "paises_com_grupo_diferente": 2
+    },
+    {
+      "cenario": "Imputação por cinco vizinhos",
+      "paises": 167,
+      "ari": 0.9816694081535348,
+      "silhueta": 0.39545964455773897,
+      "paises_com_grupo_diferente": 1
+    },
+    {
+      "cenario": "Sem transformação de assimetria",
+      "paises": 167,
+      "ari": 0.36948907696272787,
+      "silhueta": 0.4465088781928943,
+      "paises_com_grupo_diferente": 64
+    },
+    {
+      "cenario": "Sem escalonamento final",
+      "paises": 167,
+      "ari": 0.7147253624493091,
+      "silhueta": 0.603141562893538,
+      "paises_com_grupo_diferente": 17
+    },
+    {
+      "cenario": "Inflação da Turquia tratada como ausente",
+      "paises": 167,
+      "ari": 1.0,
+      "silhueta": 0.38435464533198144,
+      "paises_com_grupo_diferente": 0
+    },
+    {
+      "cenario": "Somente países com quatro valores válidos",
+      "paises": 161,
+      "ari": 1.0,
+      "silhueta": 0.39693954827224887,
+      "paises_com_grupo_diferente": 0
+    }
+  ],
+  "estabilidade_sementes": [
+    {
+      "semente": 0,
+      "ari": 1.0
+    },
+    {
+      "semente": 7,
+      "ari": 1.0
+    },
+    {
+      "semente": 21,
+      "ari": 1.0
+    },
+    {
+      "semente": 84,
+      "ari": 1.0
+    },
+    {
+      "semente": 123,
+      "ari": 1.0
+    }
+  ],
+  "versoes": {
+    "python": "3.14.7",
+    "pandas": "3.0.5",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.1"
+  }
+}

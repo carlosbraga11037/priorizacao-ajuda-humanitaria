@@ -1,0 +1,4 @@
+﻿grupo,perfil,paises,child_mort_median,child_mort_mean,child_mort_min,child_mort_max,income_median,income_mean,income_min,income_max,acesso_esgoto_pct_median,acesso_esgoto_pct_mean,acesso_esgoto_pct_min,acesso_esgoto_pct_max,inflation_median,inflation_mean,inflation_min,inflation_max
+0,Necessidades mais graves,49,88.2,88.010204,19.3,208,1870,2293.7347,609,5900,26.3,27.618367,7,58.6,8.79,11.333571,0.885,104
+1,Necessidades intermediárias,65,19.8,26.212308,5.5,111,9960,12310.615,2950,45400,57.7,57.441538,30.2,81.5,7.14,1548.7142,0.48,100000
+2,Melhores condições relativas,53,5.2,6.3735849,2.6,15,32500,36949.434,9720,125000,85.4,84.728302,65.4,100,1.22,2.2211321,-4.21,16.7

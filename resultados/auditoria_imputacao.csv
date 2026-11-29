@@ -1,0 +1,7 @@
+﻿country,indicador,valor_original,motivo,valor_imputado
+Chile,child_mort,-8,Mortalidade negativa,19.3
+Tanzania,child_mort,,Ausência original,19.3
+Bangladesh,income,99999,Código suspeito 99999 repetido em diferentes indicadores,10180
+Nepal,acesso_esgoto_pct,99999,Código suspeito 99999 repetido em diferentes indicadores,58.6
+Rwanda,acesso_esgoto_pct,,Ausência original,58.6
+Jordan,inflation,,Ausência original,5.265
