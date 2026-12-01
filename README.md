@@ -32,6 +32,8 @@ A base da HELP International (`paises_help_international.csv`) reúne 167 paíse
 
 ## Resultados
 
+![Perfis dos três grupos: mortalidade infantil, renda, acesso a esgoto e inflação](resultados/03_perfis.png)
+
 | Perfil (K-Means) | Países | Mortalidade infantil (mediana) | Renda (mediana) | Acesso a esgoto (mediana) |
 |---|---:|---:|---:|---:|
 | Necessidades mais graves | 49 | 88,2 | 1.870 | 26,3% |
